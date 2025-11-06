@@ -17,3 +17,4 @@
 | KR3     | Återställning | Kontrollera att återställning återställer till ursprungligt läge |
 | KR4     | Highlight | Kontrollera att highlight fungerar och synkroniseras med UI |
 
+
