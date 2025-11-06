@@ -7,11 +7,11 @@ Denna kravspecifikation beskriver de funktionella krav som gäller för Text Enh
 
 | ID   | Namn             | Typ         | Prioritet | Testfall         | Beskrivning |
 |------|------------------|-------------|-----------|------------------|-------------|
-| KR1  | Ändra textstorlek| Funktionellt| Hög       | [Test1.1]        | Användaren ska kunna öka och minska textstorlek |
-| KR2  | Ändra font       | Funktionellt| Medel     | [Test2.1]        | Användaren ska kunna byta font på vald text |
-| KR3  | Ändra färg       | Funktionellt| Hög       | [Test3.1]        | Användaren ska kunna ändra textfärg |
-| KR4  | Återställning    | Funktionellt| Hög       | [Test4.1]        | Användaren ska kunna återställa text till ursprungligt skick |
-| KR5  | Highlight        | Funktionellt| Medel     | [Test5.1]        | Pluginet ska visuellt visa vilka element som är med i den aktiva selektionen |
+| KR1  | Ändra textstorlek| Funktionellt| Hög       | [Test1]        | Användaren ska kunna öka och minska textstorlek |
+| KR2  | Ändra font       | Funktionellt| Medel     | [Test2]        | Användaren ska kunna byta font på vald text |
+| KR3  | Ändra färg       | Funktionellt| Hög       | [Test3]        | Användaren ska kunna ändra textfärg |
+| KR4  | Återställning    | Funktionellt| Hög       | [Test4]        | Användaren ska kunna återställa text till ursprungligt skick |
+| KR5  | Highlight        | Funktionellt| Medel     | [Test5]        | Pluginet ska visuellt visa vilka element som är med i den aktiva selektionen |
 
 ## KR1: Ändra textstorlek
 Som användare med nedsatt syn eller andra funktionsvariationer vill jag kunna justera textstorleken utan att behöva zooma in eller ut på sidan.
