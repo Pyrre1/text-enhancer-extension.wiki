@@ -1,0 +1,1 @@
+Visuell kontroll av funktikon.
