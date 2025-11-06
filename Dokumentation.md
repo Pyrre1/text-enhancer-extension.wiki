@@ -19,11 +19,11 @@ Som användare med nedsatt syn eller andra funktionsvariationer vill jag kunna j
 **Delkrav:**
 - Öka textstorlek stegvis
 - Minska textstorlek stegvis
-- sätta till ett min/max-värde
+- Sätta till ett min/max-värde
 - Återställ till standardstorlek
 
 **Testfall:**
-- [Test1] Välj textkategori, klicka “Öka storlek” — verifiera att texten blir större
+- [Test1] Välj textkategori, klicka “Öka storlek” — verifiera att texten blir större. (Resultatet ska vara att texten ändras enligt användarens val.)
 
 ## KR2: Ändra font
 Som användare vill jag kunna byta font för att anpassa utseendet och underlätta läsandet.
@@ -41,7 +41,7 @@ Som användare vill jag kunna byta färg, både text och textbakgrund för att a
 **Delkrav:**
 - Byt färg efter förvalda settings
 - Kunna välja färg på text och/eller bakgrund efter eget önskemål
-- Återställ font
+- Återställ färg
 
 **Testfall:**
 - [Test3] Välj textkategori, klicka på förvalsknappar, eller egenvals-rutorna — verifiera att färgen ändras
